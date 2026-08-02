@@ -1,5 +1,7 @@
 module;
+
 #include <cstdint>
+
 export module BusinessLogic.EveryNCalls;
 
 import BusinessLogic.TickableConcept;

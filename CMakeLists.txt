@@ -86,6 +86,11 @@ option(HDL_ENABLE_TOOLING_TARGETS "Enable tooling targets like integration/docs/
 if(HDL_ENABLE_TOOLING_TARGETS)
 
   include("${HARDWARE_APP_DIR}/CodeCoverage.cmake" OPTIONAL)
+include("${HARDWARE_APP_DIR}/StaticAnalysis.cmake" OPTIONAL)
+
+    
+
+ # Software/STM32F103RBTx/Application/StaticAnalysis.cmake
 #  include("${CMAKE_SOURCE_DIR}/DevOps/Cmake/CStaticAnalysis.cmake" OPTIONAL)
 #  include("${CMAKE_SOURCE_DIR}/DevOps/Cmake/DocsCoverage.cmake" OPTIONAL)
 

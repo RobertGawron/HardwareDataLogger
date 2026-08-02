@@ -1,5 +1,5 @@
-module;
-
+module EventHandlers;
+/*
 #include <cstdint>
 #include <utility>
 #include <print>
@@ -187,3 +187,4 @@ bool sdCardReset() noexcept
 
     return result;
 }
+    */

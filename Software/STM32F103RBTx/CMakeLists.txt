@@ -110,6 +110,9 @@ target_compile_options(${PROJECT_NAME} PRIVATE
         -fno-rtti
         -fno-threadsafe-statics
 
+        # Diagnostic workaround for GCC C++ modules lazy-load ICE
+        -fno-module-lazy
+        
         # AUDIT NOTE: Suppress 'register' keyword warnings from ST HAL/LL headers.
         # The 'register' keyword was removed in C++17. ST's vendor headers use it 
         # for legacy C-compatibility. We cannot modify vendor headers because they 

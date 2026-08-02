@@ -2,7 +2,6 @@ module;
 
 #include <array>
 #include <atomic>
-#include <cstddef>
 #include <cstdint>
 #include <span>
 #include <utility>

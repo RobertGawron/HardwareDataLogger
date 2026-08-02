@@ -1,5 +1,10 @@
 {
     "C_Cpp.default.cppStandard": "c++23",
-    "C_Cpp.default.intelliSenseMode": "gcc-x64", 
+    "C_Cpp.default.intelliSenseMode": "gcc-x64",
     "cmake.configureOnOpen": false
+
+    "github.copilot.enable": {
+        "*": true,
+        "cpp": false
+    }
 }

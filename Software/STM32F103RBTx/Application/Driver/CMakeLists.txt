@@ -23,8 +23,8 @@ target_sources(DriverInterface
         Interface/UartStatus.cppm
 )
 
-if(BUILD_IS_FOR_HARDWARE)
+#if(BUILD_IS_FOR_HARDWARE)
     add_subdirectory(Hardware)
-else()
-    add_subdirectory(Simulation)
-endif()
+#else()
+#    add_subdirectory(Simulation)
+#endif()
