@@ -1,5 +1,7 @@
 module;
 
+#include <variant>
+
 #include "MyApplication.hpp"
 
 #include "stm32f1xx_hal.h"

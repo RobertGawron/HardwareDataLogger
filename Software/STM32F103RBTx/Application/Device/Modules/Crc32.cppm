@@ -11,6 +11,13 @@ export namespace Device
     class Crc32 final
     {
     public:
+        Crc32() = delete;
+        ~Crc32() = delete;
+        Crc32(const Crc32 &) = delete;
+        Crc32 &operator=(const Crc32 &) = delete;
+        Crc32(Crc32 &&) = delete;
+        Crc32 &operator=(Crc32 &&) = delete;
+
         /**
          * @brief Computes the CRC32 checksum over a span of data.
          *
@@ -29,13 +36,6 @@ export namespace Device
 
             return crc ^ FINAL_XOR_VALUE;
         }
-
-        Crc32() = delete;
-        ~Crc32() = delete;
-        Crc32(const Crc32 &) = delete;
-        Crc32 &operator=(const Crc32 &) = delete;
-        Crc32(Crc32 &&) = delete;
-        Crc32 &operator=(Crc32 &&) = delete;
 
     private:
         static constexpr std::uint32_t INITIAL_REMAINDER = 0xFFFFFFFFU;

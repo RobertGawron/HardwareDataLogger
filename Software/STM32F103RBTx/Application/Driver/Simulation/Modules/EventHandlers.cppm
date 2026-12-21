@@ -26,6 +26,7 @@ export using SdCardStartCallback = bool (*)(void);
 export using SdCardStopCallback = bool (*)(void);
 export using SdCardResetCallback = bool (*)(void);
 
+/*
 // Only functions need C linkage
 export extern "C"
 {
@@ -47,4 +48,4 @@ export extern "C"
     auto sdCardStop(void) noexcept -> bool;
     auto sdCardReset(void) noexcept -> bool;
     auto sdCardClose(void) noexcept -> SdCardStatus_t;
-}
+}*/

@@ -1,9 +1,7 @@
 module;
 
 #include <array>
-#include <cstddef>
 #include <cstdint>
-#include <functional>
 #include <utility>
 
 export module BusinessLogic.MeasurementSubsystem;
@@ -83,16 +81,13 @@ export namespace BusinessLogic
         using RecorderArray = std::array<Device::RecorderVariant, RECORDERS_COUNT>;
         RecorderArray recorders;
 
-        using MeasurementCoordinatorType =
-            BusinessLogic::MeasurementCoordinator<SourceArray, RecorderArray>;
-
-        MeasurementCoordinatorType measurement;
+        BusinessLogic::MeasurementCoordinator measurement;
 
 #warning dont hardcode, made methods for TIM2 data move to driver
         static constexpr std::uint32_t MEASUREMENT_EVERY_N_CALLS = 12'000U;
 
         using MeasurementEveryMinute =
-            BusinessLogic::EveryNCalls<MeasurementCoordinatorType, MEASUREMENT_EVERY_N_CALLS>;
+            BusinessLogic::EveryNCalls<MeasurementCoordinator, MEASUREMENT_EVERY_N_CALLS>;
 
         MeasurementEveryMinute measurementEveryMinute;
     };

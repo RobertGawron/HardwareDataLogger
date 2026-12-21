@@ -1,9 +1,7 @@
 module;
 
-#include <array>
-#include <cstddef>
 #include <functional>
-#include <utility>
+#include <span>
 
 module BusinessLogic.MeasurementSubsystem;
 
@@ -31,7 +29,9 @@ namespace BusinessLogic
           sdCardRecorder{drivers.sdCard},
           recorders{std::ref(wifiRecorder),
                     std::ref(sdCardRecorder)},
-          measurement{sources, recorders},
+          measurement{
+              std::span<Device::SourceVariant>{sources},
+              std::span<Device::RecorderVariant>{recorders}},
           measurementEveryMinute{measurement}
     {
     }

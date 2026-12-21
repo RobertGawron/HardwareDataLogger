@@ -33,7 +33,7 @@ The project has the following features:
 #### STM32F103RBTx Board
 The STM32F103RBTx serves as the main microcontroller, handling data acquisition, processing, serialization, and user interaction.
 
-* Toolchain: C++23, CubeMX, CMake.
+* Toolchain: C++26, CubeMX, CMake.
 * [More info.](./Software/STM32F103RBTx/README.md)
 
 #### ESP32WROOM32E
@@ -57,7 +57,7 @@ Due to the availability of low-cost, high-quality PCB manufacturing, home-etched
 
 ## Simulation
 
-Embedded development is cool, but constantly flashing the target device for non-hardware-related logic, like the human-machine interface, can be time-consuming and frustrating. To make this easier, a simulation was developed that isolates the firmware not directly tied to hardware, adds stubs for drivers, and includes a GUI. This allows all high-level aspects, such as what’s displayed on the LCD, user interaction via buttons, and data parsing, to be tested without the need for hardware.
+All high-level aspects, such as what’s displayed on the LCD, user interaction via buttons, and data parsing, to be tested without the need for hardware.
 
 While this simulation handles the firmware, speed of execution isn't a concern since it focuses solely on high-level logic. For hardware or driver-related issues, traditional methods like using an oscilloscope or logic analyzer are still necessary, as the simulation cannot be used.
 

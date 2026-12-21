@@ -24,6 +24,13 @@ export namespace Device
     class WiFiSerializer final
     {
     public:
+        WiFiSerializer() = delete;
+        ~WiFiSerializer() = delete;
+        WiFiSerializer(const WiFiSerializer &) = delete;
+        WiFiSerializer &operator=(const WiFiSerializer &) = delete;
+        WiFiSerializer(WiFiSerializer &&) = delete;
+        WiFiSerializer &operator=(WiFiSerializer &&) = delete;
+
         /**
          * @brief Serializes a measurement into the provided buffer.
          * Format: [Length (2, LE)][SourceID (1)][Value (N, LE)][CRC (4, LE)]
@@ -81,13 +88,6 @@ export namespace Device
         {
             return PROTOCOL_OVERHEAD + getMaxVariantSize<MeasurementType::DataVariant>();
         }
-
-        WiFiSerializer() = delete;
-        ~WiFiSerializer() = delete;
-        WiFiSerializer(const WiFiSerializer &) = delete;
-        WiFiSerializer &operator=(const WiFiSerializer &) = delete;
-        WiFiSerializer(WiFiSerializer &&) = delete;
-        WiFiSerializer &operator=(WiFiSerializer &&) = delete;
 
     private:
         static constexpr std::size_t FIELD_LEN_SIZE{2};
